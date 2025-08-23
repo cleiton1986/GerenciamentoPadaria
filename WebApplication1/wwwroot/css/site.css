@@ -1,0 +1,25 @@
+.my-error-class {
+    color: #FF0000; /* red */
+}
+
+.my-valid-class {
+    color: #00CC00; /* green */
+}
+
+.toast {
+   position: fixed;
+   display: flex;
+   justify-content: space-between;
+   bottom: 0px;
+   right: 0;
+   width: 100%;
+    
+    /*background-color: rgb(100, 0, 100);
+    font-family: sans-serif;*/
+   transition: bottom 500ms;
+}
+
+body, label, div {
+    font-family: "Fira Sans", serif;
+    font-size: 1rem !important;
+}

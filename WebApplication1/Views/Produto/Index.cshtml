@@ -1,0 +1,50 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_LayoutPadrao.cshtml";
+}
+
+<div class="row g-3 form-group">
+    <div class="col-md-6">
+        <label for="nome" class="form-label form-text text-muted">Nome</label>
+        <input type="text" class="form-control" id="nome" name="nome" required>
+    </div>
+    <div class="col-md-6">
+        <label for="Cpf" class="form-label form-text text-muted">Tipo</label>
+        <input type="text" class="form-control" id="Cpf" name="Cpf" required>
+    </div>
+
+
+    <div class="col-md-6">
+        <label for="ddlTipo">Tipo</label>
+        <select class="form-control" id="ddlTipo" name="ddlTipo">
+            <option>Selecione..</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+        </select>
+    </div>
+
+    <div class="col-md-6">
+        <label for="preco" class="form-label form-text text-muted">Preço</label>
+        <input type="text" class="form-control" id="preco" name="preco" required>
+    </div>
+
+    <div class="col-md-6">
+        <label for="quantidade" class="form-label form-text text-muted">Quantidade</label>
+        <input type="number" class="form-control" id="quantidade" name="quantidade" min="1" max="31" required>
+    </div>
+
+    <div class="col-md-6">
+        <label for="marca" class="form-label form-text text-muted">Marca</label>
+        <input type="text" class="form-control" id="marca" name="marca" required>
+    </div>
+    <br />
+
+    <div class="col-12">
+        <button type="submit" class="btn btn-primary">Enviar</button>
+    </div>
+    <br />
+    <br />
+</div>
+<script src="~/produto/produto.js"></script>

@@ -1,0 +1,55 @@
+﻿@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_LayoutPadrao.cshtml";
+}
+<form id="formCliente">
+    <div class="row g-3 form-group mb-3">
+        <div class="col-md-6">
+            <label for="nome" class="text-muted">Nome</label>
+            <input type="text" class="form-control required" id="nome" name="nome">
+        </div>
+        <div class="col-md-6">
+            <label for="Cpf" class="text-muted">Cpf</label>
+            <input type="text" class="form-control required" id="cpf" name="cpf">
+        </div>
+
+        <div class="col-md-6">
+            <label for="email" class="text-muted">E-mail</label>
+            <input type="text" class="form-control required" id="email" name="email">
+        </div>
+
+        <div class="col-md-6">
+            <label for="endereco" class="text-muted">Endereço</label>
+            <input type="text" class="form-control required" id="endereco" name="endereco">
+        </div>
+
+        <div class="input-group">
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" value="" id="ckbPesquisa">
+                <label class="form-check-label" for="ckbPesquisa">
+                    Pesquisar Produto
+                </label>
+            </div>
+        </div>
+
+        <div class="col-12 mt-md-5">
+            <button type="submit" id="btnSalvar" class="btn btn-primary">Enviar</button>
+        </div>
+        <br />
+        <br />
+
+    </div>
+    <br />
+    <br />
+
+    <div class="mostrarPesquisa d-none">
+        @await Html.PartialAsync("~/views/shared/_ProdutosViewPartial.cshtml")
+    </div>
+
+
+</form>
+
+<script src="~/javascript/cliente/cadastar/cliente.js"></script>
+<script src="~/javascript/cliente/cadastar/clienteServe.js"></script>
+<script src="~/javascript/cliente/clientevalidation.js"></script>
+
