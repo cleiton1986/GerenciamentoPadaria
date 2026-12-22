@@ -8,11 +8,9 @@ Aplicação de CRUD para o gerenciamento de uma padaria, separando responsabilid
 
 ## Arquitetura
 
-- `WebApplication1` — camada de apresentação (API)
-- `Application` — serviços e regras de aplicação
-- `Domain` — entidades e regras de domínio
-- `DataACess` — acesso a dados
-- `Testes` — testes automatizados
+- `GerenciadorPadaria.AppService` — serviços de aplicação
+- `GerenciadorPadaria.Repository` — repositórios e acesso a dados
+- `GerenciadorPadaria.Teste` e `GerenciadorPadaria.Tests` — testes automatizados
 
 ## Tecnologias
 
@@ -24,4 +22,4 @@ Aplicação de CRUD para o gerenciamento de uma padaria, separando responsabilid
 git clone https://github.com/cleiton1986/GerenciamentoPadaria.git
 ```
 
-Abra a solução `Padaria.sln` no Visual Studio, defina o projeto da API como projeto de inicialização e execute. Os testes ficam no projeto `Testes`.
+Abra a solução `GerenciamentoPadaria.sln` no Visual Studio e execute o projeto da API.
